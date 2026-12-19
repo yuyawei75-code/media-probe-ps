@@ -1,0 +1,6 @@
+*
+!/.gitignore
+!/Get-MediaInfo.ps1
+!/README.md
+!/tests/
+!/tests/Verify.ps1
